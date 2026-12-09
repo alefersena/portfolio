@@ -1,4 +1,4 @@
-# Alefer de Sena Pereira
+# Alefer Sena
 
 Suporte de TI e desenvolvedor .NET no Rio de Janeiro. Trabalho com sustentação de sistemas, APIs REST e automação — e estou construindo este portfólio com os projetos que faço fora do trabalho.
 
