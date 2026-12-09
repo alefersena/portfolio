@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark light" />
-    <meta name="description" content="Portfólio de Alefer de Sena Pereira — sustentação de Electronic Trading na Nelogica e desenvolvimento .NET no Rio de Janeiro." />
+    <meta name="description" content="Portfólio de Alefer de Sena Pereira, sustentação de Electronic Trading na Nelogica e desenvolvimento .NET no Rio de Janeiro." />
     <link rel="icon" href="data:," />
     <title>Portfólio Alefer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -384,7 +384,7 @@
           <div class="console" aria-hidden="true">
             <div class="console-head">
               <span class="d r"></span><span class="d a"></span><span class="d g"></span>
-              <span class="file">log-automation — worker service</span>
+              <span class="file">log-automation - worker service</span>
               <span class="live" data-i18n="console.live">ao vivo</span>
             </div>
             <div class="console-body" id="logStream"></div>
@@ -433,7 +433,7 @@
           <div class="reveal">
             <p data-i18n="about.p1">Sou o Alefer, moro no <strong>Rio de Janeiro</strong> e trabalho na <strong>Nelogica</strong> como Analista Desenvolvedor na parte de sustentação de serviços de <strong>Electronic Trading</strong>. É serviço crítico: se para, o mercado sente.</p>
             <p data-i18n="about.p3">Sou formado em <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong>. Em 2027, quero começar o MBA em Engenharia de Software na UFPR.</p>
-            <p data-i18n="about.p4">Meu GitHub ainda está no começo — estou subindo os projetos aos poucos.</p>
+            <p data-i18n="about.p4">Meu GitHub ainda está no começo. Estou subindo os projetos aos poucos.</p>
           </div>
           <div class="reveal">
             <div class="avatar-row">
@@ -446,7 +446,7 @@
   <span class="ck">"nome"</span><span class="cp">:</span> <span class="cs">"Alefer de Sena Pereira"</span><span class="cp">,</span>
   <span class="ck">"cargo"</span><span class="cp">:</span> <span class="cs">"Sustentação / Dev .NET"</span><span class="cp">,</span>
   <span class="ck">"empresa"</span><span class="cp">:</span> <span class="cs">"Nelogica"</span><span class="cp">,</span>
-  <span class="ck">"formacao"</span><span class="cp">:</span> <span class="cs">"ADS — tecnólogo, concluído"</span><span class="cp">,</span>
+  <span class="ck">"formacao"</span><span class="cp">:</span> <span class="cs">"ADS, tecnólogo, concluído"</span><span class="cp">,</span>
   <span class="ck">"noTrabalho"</span><span class="cp">:</span> <span class="cp">[</span><span class="cs">".NET"</span><span class="cp">,</span> <span class="cs">"APIs"</span><span class="cp">,</span> <span class="cs">"SQL Server"</span><span class="cp">],</span>
   <span class="ck">"projetoAtual"</span><span class="cp">:</span> <span class="cs">"automação de logs + front"</span><span class="cp">,</span>
   <span class="ck">"base"</span><span class="cp">:</span> <span class="cs">"Rio de Janeiro, RJ"</span>
@@ -471,7 +471,7 @@
               <dl>
                 <div class="row"><dt data-i18n="spec.type">tipo</dt><dd>Windows Service · .NET</dd></div>
                 <div class="row"><dt data-i18n="spec.sched">agendamento</dt><dd data-i18n="spec.schedV">interno, por serviço (JSON)</dd></div>
-                <div class="row"><dt data-i18n="spec.ret">retenção</dt><dd data-i18n="spec.retV">7 dias — backup e storage</dd></div>
+                <div class="row"><dt data-i18n="spec.ret">retenção</dt><dd data-i18n="spec.retV">7 dias: backup e storage</dd></div>
                 <div class="row"><dt data-i18n="spec.dest">destino</dt><dd data-i18n="spec.destV">servidor de storage (local)</dd></div>
               </dl>
             </div>
@@ -572,7 +572,7 @@
                 <li data-i18n="p2.h1">Lista os serviços e a última execução de cada um.</li>
                 <li data-i18n="p2.h2">Mostra o que foi compactado, enviado pro storage e expurgado.</li>
                 <li data-i18n="p2.h3">Destaca erro logo de cara, pra não passar batido.</li>
-                <li data-i18n="p2.h4">Lê direto o <strong>status.json</strong> e o <strong>config.json</strong> da automação, sem precisar de API no meio — e atualiza sozinho.</li>
+                <li data-i18n="p2.h4">Lê direto o <strong>status.json</strong> e o <strong>config.json</strong> da automação, sem precisar de API no meio. E atualiza sozinho.</li>
               </ul>
             </div>
             <div class="proj-block">
@@ -716,7 +716,7 @@
           { svc: 'ServicoB', msg: 'storage: upload concluído', cls: 'dim', dt: 2 },
           { svc: 'ServicoB', msg: 'expurgo: nada fora da retenção', cls: 'warn', dt: 1 },
           { svc: 'ServicoB', msg: 'ciclo concluído ✓', cls: 'ok', dt: 1 },
-          { svc: 'ServicoC', msg: 'compactar=false — só backup', cls: 'warn', dt: 300 },
+          { svc: 'ServicoC', msg: 'compactar=false, só backup', cls: 'warn', dt: 300 },
           { svc: 'ServicoC', msg: 'cópia: 203 arquivos → LogBackup', cls: 'dim', dt: 3 },
           { svc: 'ServicoC', msg: 'ciclo concluído ✓', cls: 'ok', dt: 1 }
         ];
@@ -734,7 +734,7 @@
           div.className = 'ln';
           var t = document.createElement('span'); t.className = 't'; t.textContent = '[' + fmt(sec) + '] ';
           var sv = document.createElement('span'); sv.className = 'svc'; sv.textContent = st.svc;
-          var m = document.createElement('span'); m.className = st.cls; m.textContent = ' — ' + st.msg;
+          var m = document.createElement('span'); m.className = st.cls; m.textContent = '- ' + st.msg;
           div.appendChild(t); div.appendChild(sv); div.appendChild(m);
           box.appendChild(div);
           while (box.children.length > 9) box.removeChild(box.firstChild);
@@ -820,24 +820,24 @@
           'console.status': 'status', 'console.ok': 'operational',
           'spec.running': 'running', 'spec.type': 'type', 'spec.sched': 'schedule',
           'spec.schedV': 'internal, per service (JSON)', 'spec.ret': 'retention',
-          'spec.retV': '7 days — backup and storage', 'spec.dest': 'destination',
+          'spec.retV': '7 days: backup and storage', 'spec.dest': 'destination',
           'spec.destV': 'storage server (local)', 'spec.panelV': 'real-time lookup',
           'about.title': 'About me',
           'about.p1': 'I\u2019m Alefer, I live in <strong>Rio de Janeiro</strong> and work at <strong>Nelogica</strong> as a Developer Analyst supporting <strong>Electronic Trading</strong> services. It\u2019s critical stuff: if it stops, the market feels it.',
           'about.p3': 'I hold a technologist degree in <strong>Systems Analysis and Development (ADS)</strong>. In 2027 I plan to start an MBA in Software Engineering at UFPR.',
-          'about.p4': 'My GitHub is just getting started — I\u2019m uploading projects little by little.',
+          'about.p4': 'My GitHub is just getting started. I\u2019m uploading projects little by little.',
           'about.who': 'Support & Ops / .NET Developer',
           'projects.title': 'Featured projects',
           'projects.sub': 'Few, but real: it\u2019s what I use at work.',
           'lbl.what': 'What it is', 'lbl.how': 'How it works', 'lbl.role': 'My role', 'lbl.next': 'Next steps',
           'p1.title': 'Log automation',
           'p1.flow': 'each service\u2019s flow, in the order it runs',
-          'p1.what': 'Electronic Trading services generate a large volume of logs, every day. This automation runs as a Windows Service and handles the whole cycle: copy, compress, back up, send to storage and delete what expired — no one has to remember to do it by hand.',
+          'p1.what': 'Electronic Trading services generate a large volume of logs, every day. This automation runs as a Windows Service and handles the whole cycle: copy, compress, back up, send to storage and delete what expired. No one has to remember to do it by hand.',
           'p1.h1': 'Watches the log folder of each configured service.',
           'p1.h2': '<strong>Compresses with 7-Zip</strong> and moves it to a backup folder on the same server.',
           'p1.h3': 'Sends the packages to the <strong>storage server</strong>.',
           'p1.h4': '<strong>Purge</strong> with 7-day retention, in the backup folder and on storage.',
-          'p1.h5': 'Everything is set in a <strong>JSON</strong> file: per service, what it does — compress, back up, send — is true/false.',
+          'p1.h5': 'Everything is set in a <strong>JSON</strong> file: per service, what it does (compress, back up, send) is true/false.',
           'p1.h6': 'The <strong>schedule runs inside the service itself</strong>, in .NET, like an internal Task Scheduler.',
           'p1.role': 'My project, from design to code. It was born from a routine I used to do by hand in support.',
           'p1.next': 'The front-end is done, in Blazor with Tailwind CSS, to track what was processed. The public version uses fake data.',
@@ -850,10 +850,10 @@
           'p2.h1': 'Lists the services and each one\u2019s latest run.',
           'p2.h2': 'Shows what was compressed, sent to storage and purged.',
           'p2.h3': 'Highlights errors right away, so nothing slips through.',
-          'p2.h4': 'Reads the automation\u2019s <strong>status.json</strong> and <strong>config.json</strong> directly, no API in between — and refreshes on its own.',
-          'p2.role': 'I built the front-end for the solution I created myself, in Blazor and Tailwind CSS — it was my way of practicing front-end with a real problem at hand.',
+          'p2.h4': 'Reads the automation\u2019s <strong>status.json</strong> and <strong>config.json</strong> directly, no API in between. And refreshes on its own.',
+          'p2.role': 'I built the front-end for the solution I created myself, in Blazor and Tailwind CSS. It was my way of practicing front-end with a real problem at hand.',
           'exp.title': 'Where I\u2019ve been',
-          'exp.sub': 'I came from support and operations — that\u2019s where my way of developing comes from: thinking about whoever runs the system afterwards.',
+          'exp.sub': 'I came from support and operations. That\u2019s where my way of developing comes from: thinking about whoever runs the system afterwards.',
           'exp.t1when': 'current', 'exp.t1role': 'Developer Analyst, Electronic Trading · Nelogica',
           'exp.t1a': 'Support and operations for Electronic Trading services, in the financial market.',
           'exp.t1c': 'Work with .NET, APIs and SQL Server day to day.',
