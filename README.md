@@ -7,6 +7,6 @@ Desenvolvedor .NET no Rio de Janeiro. Trabalho com sustentação de sistemas, AP
 
 ## Projeto em destaque
 
-**[log-automation-service](https://github.com/alefersena/log-automation-service)** — Worker Service em .NET 8 que cuida do ciclo de vida dos logs de vários serviços: copia, compacta com 7-Zip, envia para o storage com SHA-256 e faz o expurgo. Configuração num único `config.json`, agendamento com Quartz (rotina diária às 02:00 e retry de hora em hora) e painel em Blazor + Tailwind para acompanhar tudo.
+**[log-automation-service](https://github.com/alefersena/log-automation-service)**  Worker Service em .NET 8 que cuida do ciclo de vida dos logs de vários serviços: copia, compacta com 7-Zip, envia para o storage com SHA-256 e faz o expurgo. Configuração num único `config.json`, agendamento com Quartz (rotina diária às 02:00 e retry de hora em hora) e painel em Blazor + Tailwind para acompanhar tudo.
 
 É uma recriação genérica de uma ferramenta que desenvolvi no trabalho.
