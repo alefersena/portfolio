@@ -584,6 +584,62 @@
             </div>
           </div>
         </article>
+
+        <article class="project reveal">
+          <div>
+            <div class="spec">
+              <div class="spec-head"><span class="dot"></span>support-tickets<span class="run" data-i18n="spec.running">rodando</span></div>
+              <dl>
+                <div class="row"><dt data-i18n="spec.type">tipo</dt><dd>API + Worker + Blazor</dd></div>
+                <div class="row"><dt data-i18n="spec.queue">fila</dt><dd>RabbitMQ</dd></div>
+                <div class="row"><dt data-i18n="spec.db">banco</dt><dd>SQL Server</dd></div>
+                <div class="row"><dt data-i18n="spec.deploy">deploy</dt><dd>Docker Compose</dd></div>
+              </dl>
+            </div>
+            <div class="code-card">
+              <div class="code-head"><span class="d"></span><span class="d"></span><span class="d"></span><span class="file">ticket-events</span></div>
+              <div class="flow">
+                <span class="step" data-i18n="p3.s1">novo chamado</span><span class="arr">→</span>
+                <span class="step">API</span><span class="arr">→</span>
+                <span class="step">RabbitMQ</span><span class="arr">→</span>
+                <span class="step">Worker</span><span class="arr">→</span>
+                <span class="step" data-i18n="p3.s5">notificação</span>
+              </div>
+              <div class="flow-note" data-i18n="p3.flow">do chamado novo até a notificação registrada</div>
+            </div>
+          </div>
+          <div>
+            <div class="proj-meta">03 · .NET · RabbitMQ · Docker</div>
+            <h3 class="proj-title" data-i18n="p3.title">Sistema de chamados</h3>
+            <div class="proj-block">
+              <div class="lbl" data-i18n="lbl.what">O que é</div>
+              <p data-i18n="p3.what">Sistema de suporte com cadastro de chamados, mudança de status e notificações. A API recebe o chamado, publica um evento na fila do RabbitMQ e o Worker grava a notificação no banco, sem travar a resposta da API.</p>
+            </div>
+            <div class="proj-block">
+              <div class="lbl" data-i18n="lbl.how">Como funciona</div>
+              <ul>
+                <li data-i18n="p3.h1">Cria, lista, atualiza o status e exclui chamados, com filtro por status e prioridade.</li>
+                <li data-i18n="p3.h2">Cada criação e mudança de status publica um evento na fila do RabbitMQ.</li>
+                <li data-i18n="p3.h3">O Worker consome a fila e grava a notificação no SQL Server, com retry se falhar.</li>
+                <li data-i18n="p3.h4">Front em Blazor pra abrir chamado, mudar status e ver as notificações.</li>
+              </ul>
+            </div>
+            <div class="proj-block">
+              <div class="lbl" data-i18n="lbl.role">Minha participação</div>
+              <p data-i18n="p3.role">Projeto meu, do desenho ao código, pra treinar API, mensageria e Docker com um problema que eu conheço bem: suporte.</p>
+            </div>
+            <div class="proj-block">
+              <div class="lbl" data-i18n="lbl.next">Próximos passos</div>
+              <p data-i18n="p3.next">Próximo passo: comentários nos chamados e alerta de SLA.</p>
+            </div>
+            <div class="tags">
+              <span class="tag">C#</span><span class="tag">.NET</span><span class="tag">ASP.NET Core</span><span class="tag">SQL Server</span><span class="tag">RabbitMQ</span><span class="tag">Docker</span><span class="tag">Blazor</span>
+            </div>
+            <div class="proj-actions">
+              <a class="btn" href="https://github.com/alefersena/support-ticket-system" target="_blank" rel="noopener"><span data-i18n="p3.btn">Ver no GitHub</span> ↗</a>
+            </div>
+          </div>
+        </article>
       </section>
 
       <!-- ================= EXPERIÊNCIA ================= -->
@@ -853,6 +909,18 @@
           'p2.h3': 'Highlights errors right away, so nothing slips through.',
           'p2.h4': 'Reads the automation\u2019s <strong>status.json</strong> and <strong>config.json</strong> directly, no API in between. And refreshes on its own.',
           'p2.role': 'I built the front-end for the solution I created myself, in Blazor and Tailwind CSS. It was my way of practicing front-end with a real problem at hand.',
+          'spec.queue': 'queue', 'spec.db': 'database', 'spec.deploy': 'deploy',
+          'p3.s1': 'new ticket', 'p3.s5': 'notification',
+          'p3.flow': 'from a new ticket to the recorded notification',
+          'p3.title': 'Support ticket system',
+          'p3.what': 'Support system with ticket registration, status changes and notifications. The API receives the ticket, publishes an event to the RabbitMQ queue and the Worker records the notification in the database, without holding up the API response.',
+          'p3.h1': 'Creates, lists, updates the status of and deletes tickets, with filters by status and priority.',
+          'p3.h2': 'Each creation and status change publishes an event to the RabbitMQ queue.',
+          'p3.h3': 'The Worker consumes the queue and records the notification in SQL Server, with a retry if it fails.',
+          'p3.h4': 'Blazor front-end to open tickets, change status and see the notifications.',
+          'p3.role': 'My project, from design to code, to practice APIs, messaging and Docker with a problem I know well: support.',
+          'p3.next': 'Next step: ticket comments and SLA alerts.',
+          'p3.btn': 'View on GitHub',
           'exp.title': 'Where I\u2019ve been',
           'exp.sub': 'I came from support and operations. That\u2019s where my way of developing comes from: thinking about whoever runs the system afterwards.',
           'exp.t1when': 'current', 'exp.t1role': 'Developer Analyst, Electronic Trading · Nelogica',
